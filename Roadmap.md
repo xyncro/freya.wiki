@@ -33,3 +33,9 @@ Some small changes to the API of the common machine may be needed (and may inclu
 ### Naming/Types
 
 The 4.0 release of Freya will rationalize some of the type names, removing the Freya prefix from many of the common types, retaining Freya only in suitable places (computation expression names, and some very core type aliases). Backwards compatibility will be a priority where at all possible, although obsolete warnings are likely to be in place until a future 5.0.
+
+## Post-4.0
+
+### Repository/Component (Further) Breakdown
+
+After 4.0 is out, the goal over time will be to increase stability around the core of areas of functionality. This is likely to require breaking the repository structure down still further to a one component/one repository/one package granularity, but it's not anticipated that this will be practical until the post-4.0 timeframe. This change should only impact development, and have no impact on end users of Freya. (Thanks to [@mexx](https://github.com/mexx) for raising this prospect!)
